@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Roosters Farm | Premium Healthy Roosters</title>
+  <meta
+    name="description"
+    content="Browse healthy, vaccinated premium roosters with transparent pricing, WhatsApp ordering, delivery support, and trusted farm care."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">
+        <span class="brand-badge">RR</span>
+        <span>
+          <strong>Royal Roosters Farm</strong>
+          <small>Healthy birds, clear details, trusted delivery</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#roosters">Roosters</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="button button-soft" href="#cart">Cart <span id="cart-count">0</span></a>
+        <a class="button button-primary" href="https://wa.me/919585677016?text=Hello%2C%20I%20want%20to%20order%20a%20rooster." target="_blank" rel="noreferrer">Order on WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Trusted farm-raised stock</p>
+          <h1>Professional rooster sales with real bird details and easy ordering.</h1>
+          <p class="hero-text">
+            Choose from premium breeds like Aseel, Kadaknath, and country stock. Every listing includes age,
+            weight, health status, vaccination record, feeding details, and clear pricing so buyers can order with confidence.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#roosters">View Available Roosters</a>
+            <a class="button button-outline" href="https://wa.me/919585677016?text=Hello%2C%20I%20have%20a%20question%20about%20your%20roosters." target="_blank" rel="noreferrer">Ask on WhatsApp</a>
+          </div>
+          <ul class="hero-highlights">
+            <li>Healthy birds guaranteed</li>
+            <li>UPI and Cash on Delivery available</li>
+            <li>Fast delivery in selected areas</li>
+          </ul>
+        </div>
+        <aside class="hero-panel">
+          <div class="hero-card">
+            <p class="card-label">Today’s featured bird</p>
+            <h2>Champion Aseel</h2>
+            <p class="price-line">Rs. 8,500 <span>10% off this week</span></p>
+            <ul class="spec-list">
+              <li><strong>Age:</strong> 14 months</li>
+              <li><strong>Weight:</strong> 4.8 kg</li>
+              <li><strong>Color:</strong> Dark red</li>
+              <li><strong>Health:</strong> Active, vaccinated, vet-checked</li>
+            </ul>
+            <a class="button button-primary full" href="https://wa.me/919585677016?text=Hello%2C%20I%20want%20to%20book%20the%20Champion%20Aseel." target="_blank" rel="noreferrer">Book This Rooster</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <article><strong>100+</strong><span>Farm photos and gallery items</span></article>
+        <article><strong>Vaccinated</strong><span>Every listed bird includes health details</span></article>
+        <article><strong>Same-day response</strong><span>WhatsApp support for orders and doubts</span></article>
+        <article><strong>Transparent delivery</strong><span>Areas, charges, and ETA shown clearly</span></article>
+      </div>
+    </section>
+
+    <section class="section container" id="roosters">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Available stock</p>
+          <h2>Browse premium roosters</h2>
+        </div>
+        <p>Filter by breed, price, or age to quickly find the right bird for your farm or personal collection.</p>
+      </div>
+      <div class="filter-bar" aria-label="Rooster filters">
+        <label><span>Search</span><input id="search-input" type="search" placeholder="Search breed or color"></label>
+        <label>
+          <span>Breed</span>
+          <select id="breed-filter">
+            <option value="all">All breeds</option>
+            <option value="Aseel">Aseel</option>
+            <option value="Kadaknath">Kadaknath</option>
+            <option value="Country">Country</option>
+          </select>
+        </label>
+        <label>
+          <span>Max price</span>
+          <select id="price-filter">
+            <option value="all">Any price</option>
+            <option value="5000">Up to Rs. 5,000</option>
+            <option value="8000">Up to Rs. 8,000</option>
+            <option value="12000">Up to Rs. 12,000</option>
+          </select>
+        </label>
+        <label>
+          <span>Age</span>
+          <select id="age-filter">
+            <option value="all">Any age</option>
+            <option value="young">Up to 10 months</option>
+            <option value="mid">11 to 14 months</option>
+            <option value="mature">15+ months</option>
+          </select>
+        </label>
+      </div>
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container order-grid">
+        <div id="cart" class="cart-panel">
+          <p class="eyebrow">Simple checkout</p>
+          <h2>Cart and WhatsApp ordering</h2>
+          <div id="cart-items" class="cart-items"><p class="empty-cart">No roosters added yet.</p></div>
+          <div class="cart-footer">
+            <div><span>Total</span><strong id="cart-total">Rs. 0</strong></div>
+            <a id="whatsapp-cart-link" class="button button-primary full" href="https://wa.me/919585677016?text=Hello%2C%20I%20want%20to%20order%20from%20your%20website." target="_blank" rel="noreferrer">Order Cart on WhatsApp</a>
+          </div>
+        </div>
+        <div class="payment-panel">
+          <p class="eyebrow">Payment options</p>
+          <h2>Safe and flexible payment methods</h2>
+          <div class="payment-cards">
+            <article><h3>UPI Payments</h3><p>Accept Google Pay, PhonePe, Paytm, and any UPI app.</p><small>UPI ID: royalroosters@upi</small></article>
+            <article><h3>Cash on Delivery</h3><p>Available for selected nearby delivery zones after confirmation.</p><small>COD subject to delivery area</small></article>
+            <article><h3>Special Offers</h3><p>Combo pricing for 2 or more roosters and seasonal discounts.</p><small>Ask on WhatsApp for bulk rates</small></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="delivery">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Shipping details</p>
+          <h2>Delivery and order tracking</h2>
+        </div>
+        <p>Set clear expectations about service areas, charges, timelines, and live order progress.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card"><h3>Delivery Areas</h3><p>Hyderabad, Vijayawada, Guntur, Chennai, Bengaluru, and nearby towns by request.</p></article>
+        <article class="info-card"><h3>Delivery Charges</h3><p>Starts from Rs. 300 depending on distance, bird size, and order quantity.</p></article>
+        <article class="info-card"><h3>Estimated Time</h3><p>Within 1 to 3 days after order confirmation for eligible service areas.</p></article>
+        <article class="info-card"><h3>Tracking Status</h3><div class="tracking-list"><span>Confirmed</span><span>Shipped</span><span>Delivered</span></div></article>
+      </div>
+    </section>
+
+    <section class="section section-gallery" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Farm gallery</p>
+            <h2>Photos and video-ready showcase</h2>
+          </div>
+          <p>Use this section for your 100+ real bird photos and short clips to increase buyer trust.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-tile tall"><img class="gallery-photo" src="https://images.pexels.com/photos/34770/haan-crows-mohawk.jpg?cs=srgb&dl=pexels-pixabay-34770.jpg&fm=jpg" alt="Breed close-up"><span>Breed close-up</span></div>
+          <div class="gallery-tile"><img class="gallery-photo" src="https://images.pexels.com/photos/13607889/pexels-photo-13607889.jpeg?cs=srgb&dl=pexels-jmhcarriger-13607889.jpg&fm=jpg" alt="Side profile"><span>Side profile</span></div>
+          <div class="gallery-tile"><img class="gallery-photo" src="https://images.pexels.com/photos/10913529/pexels-photo-10913529.jpeg?cs=srgb&dl=pexels-luis-sousa-166598074-10913529.jpg&fm=jpg" alt="Farm walk video"><span>Farm walk video</span></div>
+          <div class="gallery-tile"><img class="gallery-photo" src="https://images.pexels.com/photos/20023474/pexels-photo-20023474.jpeg?cs=srgb&dl=pexels-erika-halasz-1168111-20023474.jpg&fm=jpg" alt="Health check photo"><span>Health check photo</span></div>
+          <div class="gallery-tile wide"><img class="gallery-photo" src="https://images.pexels.com/photos/15456264/pexels-photo-15456264.jpeg?cs=srgb&dl=pexels-messina-15456264.jpg&fm=jpg" alt="Bulk stock overview"><span>Bulk stock overview</span></div>
+          <div class="gallery-tile"><img class="gallery-photo" src="https://images.pexels.com/photos/14654821/pexels-photo-14654821.jpeg?cs=srgb&dl=pexels-raksasok-heng-10957066-14654821.jpg&fm=jpg" alt="Feeding routine"><span>Feeding routine</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="reviews">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Customer confidence</p>
+          <h2>Ratings and feedback</h2>
+        </div>
+        <p>Reviews help first-time buyers trust your birds, pricing, and delivery process.</p>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card"><strong>4.9/5 rating</strong><p>"Bird received exactly as shown in photos. Healthy, active, and very strong quality."</p><span>Ramesh, Vijayawada</span></article>
+        <article class="review-card"><strong>Trusted seller</strong><p>"Quick WhatsApp support and clear vaccination details. Delivery was smooth and on time."</p><span>Arun, Hyderabad</span></article>
+        <article class="review-card"><strong>Repeat customer</strong><p>"Good farm hygiene, honest pricing, and excellent combo offer for two Kadaknath roosters."</p><span>Imran, Bengaluru</span></article>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container policy-grid">
+        <article class="policy-card">
+          <p class="eyebrow">Trust and safety</p>
+          <h2>Healthy birds guaranteed</h2>
+          <p>Every rooster listing should mention health condition, vaccination status, and care routine. Add your return or refund terms here to reduce buyer hesitation.</p>
+        </article>
+        <article class="policy-card">
+          <p class="eyebrow">Bonus growth section</p>
+          <h2>Educational content helps you sell more</h2>
+          <p>Add blog posts like "How to raise Aseel rooster", breeding guidance, feeding tips, and new stock alerts as your business grows.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h2>Royal Roosters Farm</h2>
+        <p>Professional rooster sales with honest listings, strong customer support, and mobile-friendly ordering.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li>Phone: +91 9585677016</li>
+          <li>WhatsApp: +91 9585677016</li>
+          <li>Email: sales@royalroostersfarm.in</li>
+          <li>Location: vellore, India</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Useful Info</h3>
+        <ul>
+          <li>UPI payments accepted</li>
+          <li>Delivery updates shared on WhatsApp</li>
+          <li>Bulk and combo offers available</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
